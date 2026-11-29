@@ -1,0 +1,269 @@
+.tracking-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  border: 1px solid transparent;
+  text-transform: capitalize;
+}
+
+.tracking-badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background: currentColor;
+}
+
+.tracking-badge--near {
+  color: #92400e;
+  background: #fef3c7;
+  border-color: #fcd34d;
+}
+
+.tracking-badge--arrived {
+  color: #065f46;
+  background: #d1fae5;
+  border-color: #34d399;
+}
+
+.tracking-badge--offline {
+  color: #991b1b;
+  background: #fee2e2;
+  border-color: #fca5a5;
+}
+
+.tracking-badge--default {
+  color: #1f2937;
+  background: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+.tracking-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.tracking-quick-btn {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  border-radius: 10px;
+  padding: 7px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tracking-quick-btn:hover:not(:disabled) {
+  border-color: #94a3b8;
+  background: #f8fafc;
+}
+
+.tracking-quick-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tracking-quick-btn--primary {
+  border-color: #f97316;
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.tracking-quick-btn--success {
+  border-color: #10b981;
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.tracking-float-indicator {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 1200;
+  background: #0f172a;
+  color: #f8fafc;
+  border-radius: 12px;
+  padding: 10px 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.35);
+  font-size: 12px;
+  display: grid;
+  gap: 4px;
+  min-width: 160px;
+}
+
+.tracking-float-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tracking-float-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.tracking-float-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background: #22c55e;
+}
+
+.tracking-float-dot.is-offline {
+  background: #ef4444;
+}
+
+.tracking-map-shell {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.tracking-map {
+  width: 100%;
+  height: 360px;
+}
+
+.tracking-map-footer {
+  padding: 10px 12px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tracking-driver-marker {
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  background: #2563eb;
+  border: 2px solid #ffffff;
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.35);
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1;
+  transform-origin: center center;
+}
+
+.tracking-driver-marker.offline {
+  background: #94a3b8;
+  box-shadow: 0 4px 10px rgba(71, 85, 105, 0.35);
+}
+
+.tracking-pin {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.28);
+}
+
+.tracking-pin.pickup {
+  background: #10b981;
+}
+
+.tracking-pin.drop {
+  background: #f97316;
+}
+
+.tracking-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #0f172a;
+  padding: 18px;
+}
+
+.tracking-card {
+  max-width: 1040px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.tracking-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.tracking-subtitle {
+  font-size: 13px;
+  color: #475569;
+  margin-bottom: 14px;
+}
+
+.tracking-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.tracking-tile {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: #f8fafc;
+}
+
+.tracking-tile-label {
+  font-size: 11px;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.tracking-tile-value {
+  font-size: 13px;
+  color: #0f172a;
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+.tracking-toast {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 1300;
+  background: #111827;
+  color: #f9fafb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 12px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.35);
+}
+
+@media (max-width: 768px) {
+  .tracking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tracking-map {
+    height: 300px;
+  }
+
+  .tracking-float-indicator {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+  }
+}

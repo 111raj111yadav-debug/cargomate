@@ -1,0 +1,31 @@
+{
+  "name": "cargomate-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "powershell -ExecutionPolicy Bypass -File .\\scripts\\run-dev.ps1",
+    "start": ".\\.venv\\Scripts\\python.exe -m uvicorn server:application --host 0.0.0.0 --port 5000",
+    "dev:new": ".\\.venv\\Scripts\\python.exe -m uvicorn app.asgi:application --reload --host 0.0.0.0 --port 5000",
+    "start:new": ".\\.venv\\Scripts\\python.exe -m uvicorn app.asgi:application --host 0.0.0.0 --port 5000",
+    "contract:export": ".\\.venv\\Scripts\\python.exe scripts\\export_backend_contract.py",
+    "contract:check": ".\\.venv\\Scripts\\python.exe scripts\\check_backend_contract.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "firebase-admin": "^13.6.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

@@ -1,0 +1,196 @@
+.booking-support-modal__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.42);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 18px 16px;
+  z-index: 150;
+}
+
+.booking-support-modal__dialog {
+  width: min(700px, 100%);
+  max-height: calc(100vh - 36px);
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 28px 60px rgba(15, 23, 42, 0.2);
+  padding: 18px;
+  margin: 0 auto;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-support-modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-shrink: 0;
+}
+
+.booking-support-modal__title {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.2;
+}
+
+.booking-support-modal__subtitle {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.booking-support-modal__close {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #475569;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.booking-support-modal__loader {
+  padding: 18px 0;
+}
+
+.booking-support-modal__form {
+  display: grid;
+  gap: 12px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.booking-support-modal__section {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.booking-support-modal__section-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.booking-support-modal__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 12px;
+}
+
+.booking-support-modal__field {
+  display: grid;
+  gap: 5px;
+}
+
+.booking-support-modal__field span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.booking-support-modal__field input,
+.booking-support-modal__field textarea {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font: inherit;
+  color: #0f172a;
+  background: #ffffff;
+  resize: vertical;
+}
+
+.booking-support-modal__field input[readonly] {
+  background: #ffffff;
+  color: #334155;
+}
+
+.booking-support-modal__field textarea {
+  min-height: 112px;
+  max-height: 180px;
+}
+
+.booking-support-modal__field-full {
+  grid-column: 1 / -1;
+}
+
+.booking-support-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  position: sticky;
+  bottom: 0;
+  padding-top: 10px;
+  margin-top: 2px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #ffffff 24%);
+}
+
+.booking-support-modal__btn {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booking-support-modal__btn:hover {
+  transform: translateY(-1px);
+}
+
+.booking-support-modal__btn-secondary {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.booking-support-modal__btn-primary {
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(249, 115, 22, 0.2);
+}
+
+.booking-support-modal__btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+@media (max-width: 640px) {
+  .booking-support-modal__overlay {
+    padding: 12px;
+  }
+
+  .booking-support-modal__dialog {
+    width: 100%;
+    max-height: calc(100vh - 24px);
+    padding: 16px;
+  }
+
+  .booking-support-modal__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-support-modal__actions {
+    flex-direction: column-reverse;
+  }
+
+  .booking-support-modal__btn {
+    width: 100%;
+  }
+}

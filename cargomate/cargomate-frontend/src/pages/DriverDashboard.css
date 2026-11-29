@@ -1,0 +1,1094 @@
+/* Driver Dashboard - Legacy Look */
+
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.cargomate-app {
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+  --cm-surface: #ffffff;
+  --cm-primary: #f97316;
+  --cm-secondary: #64748b;
+}
+
+.cargomate-app * {
+  box-sizing: border-box;
+}
+
+/* Header */
+.cargomate-header {
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.cargomate-header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cargomate-header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cargomate-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 800;
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+}
+
+.cargomate-site-title {
+  font-weight: 700;
+  margin: 0;
+}
+
+.cargomate-dashboard-subtitle {
+  margin: 0;
+  opacity: 0.85;
+}
+
+.cargomate-header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.cargomate-notification-btn {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  background: #ffffff;
+  display: grid;
+  place-items: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.cargomate-notification-dot {
+  width: 10px;
+  height: 10px;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  position: absolute;
+  top: 7px;
+  right: 8px;
+  background: var(--cm-primary, #f97316);
+}
+
+.cargomate-notification-wrapper {
+  position: relative;
+}
+
+.cargomate-notification-panel {
+  position: absolute;
+  top: 52px;
+  right: 0;
+  width: 360px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+  padding: 14px;
+  z-index: 20;
+}
+
+.cargomate-notification-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.cargomate-notification-header h4 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.cargomate-notification-close {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #64748b;
+}
+
+.cargomate-notification-empty {
+  padding: 12px 8px;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.cargomate-notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.cargomate-notification-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px;
+  background: #f8fafc;
+}
+
+.cargomate-notification-title {
+  font-weight: 700;
+  color: #0f172a;
+  font-size: 0.9rem;
+}
+
+.cargomate-notification-meta {
+  margin-top: 4px;
+  color: #64748b;
+  font-size: 0.8rem;
+}
+
+.cargomate-btn-accept {
+  padding: 10px 16px;
+  font-size: 0.85rem;
+  border-radius: 10px;
+  align-self: center;
+}
+
+.cargomate-user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #f1f5f9;
+  min-height: 56px;
+}
+
+.cargomate-user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--cm-primary, #f97316), #dc2626);
+  overflow: hidden;
+}
+
+.cargomate-user-avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cargomate-user-name {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.cargomate-user-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cargomate-user-company {
+  font-size: 0.78rem;
+  color: #64748b;
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Main */
+.cargomate-main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.cargomate-welcome {
+  margin-bottom: 18px;
+}
+
+.cargomate-welcome-title {
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+.cargomate-welcome-subtitle {
+  margin: 0;
+  color: var(--cm-secondary, #64748b);
+}
+
+.cargomate-profile-status-row {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cargomate-profile-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.84rem;
+}
+
+.cargomate-profile-status-header {
+  padding: 7px 14px;
+  white-space: nowrap;
+}
+
+.cargomate-profile-status-approved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.cargomate-profile-status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.cargomate-profile-status-rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.cargomate-profile-status-not-submitted {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.cargomate-profile-status-text {
+  font-size: 0.9rem;
+  color: var(--cm-secondary, #64748b);
+}
+
+.cargomate-nav-tabs {
+  display: flex;
+  gap: 28px;
+  margin: 0 0 20px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.cargomate-nav-tab {
+  border: none;
+  background: transparent;
+  color: var(--cm-secondary, #64748b);
+  padding: 12px 0;
+  font-weight: 600;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.cargomate-nav-tab:hover {
+  color: var(--cm-primary, #f97316);
+}
+
+.cargomate-nav-tab-active {
+  color: var(--cm-primary, #f97316);
+}
+
+.cargomate-nav-tab-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: var(--cm-primary, #f97316);
+}
+
+.cargomate-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.cargomate-stat-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #f8fafc;
+  padding: 16px;
+}
+
+.cargomate-stat-card-green {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.cargomate-stat-card-orange {
+  background: #fff7ed;
+  border-color: #fed7aa;
+}
+
+.cargomate-stat-card-red {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.cargomate-stat-icon {
+  font-size: 1.9rem;
+  margin-bottom: 6px;
+}
+
+.cargomate-stat-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.cargomate-stat-label {
+  margin-top: 4px;
+  color: var(--cm-secondary, #64748b);
+  font-weight: 600;
+}
+
+/* Actions */
+.cargomate-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.cargomate-add-wrapper {
+  display: inline-flex;
+}
+
+.cargomate-add-wrapper-blocked {
+  cursor: not-allowed;
+}
+
+.cargomate-btn {
+  transition: all 0.2s ease;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cargomate-btn:hover {
+  transform: translateY(-1px);
+}
+
+.cargomate-btn:active {
+  transform: translateY(0);
+}
+
+.cargomate-btn-primary {
+  color: #ffffff;
+  background: var(--cm-primary, #f97316);
+}
+
+.cargomate-btn-secondary {
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+}
+
+.cargomate-btn-disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.cargomate-btn-disabled:hover {
+  transform: none;
+}
+
+.cargomate-btn-add-transport {
+  border-radius: 12px;
+  padding: 16px 34px;
+  min-width: 330px;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(249, 115, 22, 0.28);
+}
+
+.cargomate-add-icon {
+  color: #6366f1;
+  font-size: 1.35em;
+}
+
+.cargomate-action-hint {
+  margin: 0;
+  color: var(--cm-secondary, #64748b);
+}
+
+/* Transport Listings */
+.cargomate-listings {
+  border-radius: 16px;
+  padding: 28px 32px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.cargomate-bookings {
+  margin-bottom: 24px;
+}
+
+.cargomate-booking-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.cargomate-booking-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 16px;
+  background: #ffffff;
+}
+
+.cargomate-booking-card-completed {
+  border-color: #cbd5e1;
+  border-style: dashed;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.cargomate-booking-card-completed .cargomate-booking-header,
+.cargomate-booking-card-completed .cargomate-booking-details {
+  opacity: 0.72;
+}
+
+.cargomate-booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.cargomate-booking-customer {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.cargomate-booking-meta {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.cargomate-booking-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.cargomate-booking-actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cargomate-booking-actions-stack {
+  display: grid;
+  gap: 8px;
+  justify-items: end;
+}
+
+.cargomate-btn-view-static {
+  padding: 10px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 700;
+}
+
+.cargomate-btn-complete-booking {
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(22, 163, 74, 0.18);
+}
+
+.cargomate-btn-complete-booking:disabled {
+  opacity: 0.7;
+  cursor: wait;
+  transform: none;
+}
+
+.cargomate-btn-support-booking {
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(249, 115, 22, 0.2);
+}
+
+.cargomate-listings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.cargomate-listings-title {
+  font-weight: 700;
+  margin: 0;
+}
+
+.cargomate-filter-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.cargomate-filter-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #f1f5f9;
+  color: var(--cm-secondary, #64748b);
+}
+
+.cargomate-filter-btn-active {
+  font-weight: 700;
+  color: var(--cm-primary, #f97316);
+  background: #e2e8f0;
+}
+
+/* Empty */
+.cargomate-empty-state {
+  text-align: center;
+  padding: 56px 24px;
+}
+
+.cargomate-empty-icon {
+  margin-bottom: 16px;
+  font-size: 3rem;
+}
+
+.cargomate-empty-title {
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
+.cargomate-empty-text {
+  margin: 0;
+}
+
+/* Transport cards */
+.cargomate-transport-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.cargomate-transport-card {
+  border: 2px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.cargomate-transport-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.cargomate-transport-main {
+  flex: 1;
+}
+
+.cargomate-transport-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.cargomate-transport-icon {
+  line-height: 1;
+  font-size: 2rem;
+}
+
+.cargomate-transport-vehicle {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.cargomate-transport-meta {
+  margin: 0;
+}
+
+.cargomate-badge {
+  margin-left: auto;
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.cargomate-badge-active {
+  background: #bbf7d0;
+  color: #065f46;
+}
+
+.cargomate-badge-cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.cargomate-badge-unavailable {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.cargomate-transport-details {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(130px, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.cargomate-detail-label {
+  margin-bottom: 4px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.cargomate-detail-value {
+  font-weight: 600;
+}
+
+.cargomate-detail-price {
+  font-weight: 800;
+  color: var(--cm-primary, #f97316);
+}
+
+.cargomate-transport-footer {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.cargomate-space-value {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.cargomate-transport-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 140px;
+}
+
+.cargomate-btn-edit {
+  padding: 12px 16px;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cargomate-btn-delete {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Modal */
+.cargomate-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.45);
+  z-index: 1000;
+  animation: cargomate-fadeIn 0.2s ease;
+}
+
+.cargomate-modal-active {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.cargomate-modal-content {
+  animation: cargomate-slideUp 0.25s ease;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 14px;
+  padding: 28px;
+  max-width: 920px;
+  width: min(920px, 100%);
+  box-shadow: 0 24px 46px rgba(0, 0, 0, 0.25);
+}
+
+.cargomate-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.cargomate-modal-title {
+  margin: 0;
+  font-weight: 700;
+}
+
+.cargomate-modal-close {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  line-height: 1;
+}
+
+/* Form */
+.cargomate-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cargomate-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.cargomate-form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.cargomate-scope-options {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.cargomate-scope-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.cargomate-city-chip-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.cargomate-city-chip {
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+}
+
+.cargomate-city-chip-selected {
+  border-color: #f97316;
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.cargomate-operating-city-add {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.cargomate-selected-cities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.cargomate-selected-city-tag {
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  background: #e2e8f0;
+  color: #334155;
+  font-weight: 600;
+}
+
+.cargomate-form-group-autocomplete {
+  position: relative;
+}
+
+.cargomate-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.cargomate-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+}
+
+.cargomate-input:focus {
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+}
+
+.cargomate-autocomplete-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 40;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+  max-height: 230px;
+  overflow-y: auto;
+}
+
+.cargomate-autocomplete-option {
+  width: 100%;
+  border: none;
+  background: transparent;
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: #0f172a;
+  cursor: pointer;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cargomate-autocomplete-option:last-child {
+  border-bottom: none;
+}
+
+.cargomate-autocomplete-option:hover {
+  background: #f8fafc;
+}
+
+.cargomate-autocomplete-state {
+  padding: 10px 12px;
+  font-size: 0.84rem;
+  color: #334155;
+}
+
+.cargomate-autocomplete-state-error {
+  color: #b91c1c;
+}
+
+.cargomate-form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.cargomate-btn-flex {
+  flex: 1;
+  justify-content: center;
+  padding: 13px;
+}
+
+/* Animations */
+@keyframes cargomate-fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes cargomate-slideUp {
+  from { transform: translateY(18px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .cargomate-stats-grid {
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+  }
+
+  .cargomate-listings-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .cargomate-transport-details {
+    grid-template-columns: repeat(2, minmax(130px, 1fr));
+  }
+
+  .cargomate-booking-details {
+    grid-template-columns: repeat(2, minmax(140px, 1fr));
+  }
+
+  .cargomate-header-right {
+    gap: 10px;
+  }
+
+  .cargomate-profile-status-header {
+    font-size: 0.78rem;
+    padding: 6px 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cargomate-main {
+    padding: 20px 14px;
+  }
+
+  .cargomate-header-content {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .cargomate-header-left {
+    min-width: 0;
+  }
+
+  .cargomate-site-title {
+    font-size: 1.05rem;
+  }
+
+  .cargomate-header-right {
+    gap: 8px;
+  }
+
+  .cargomate-profile-status-header {
+    font-size: 0.74rem;
+    padding: 5px 10px;
+    order: -1;
+  }
+
+  .cargomate-user-info {
+    padding: 6px 10px;
+    gap: 8px;
+  }
+
+  .cargomate-user-company {
+    display: none;
+  }
+
+  .cargomate-notification-panel {
+    width: min(90vw, 360px);
+    right: -10px;
+  }
+
+  .cargomate-booking-details {
+    grid-template-columns: 1fr;
+  }
+
+  .cargomate-dashboard-subtitle {
+    font-size: 0.8rem;
+  }
+
+  .cargomate-nav-tabs {
+    gap: 18px;
+    margin: 0 -14px 18px;
+    padding: 0 14px;
+    overflow-x: auto;
+  }
+
+  .cargomate-nav-tab {
+    white-space: nowrap;
+  }
+
+  .cargomate-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cargomate-profile-status-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .cargomate-btn-add-transport {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .cargomate-transport-content {
+    flex-direction: column;
+  }
+
+  .cargomate-transport-actions {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .cargomate-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .cargomate-modal-content {
+    padding: 18px;
+    border-radius: 12px;
+  }
+}

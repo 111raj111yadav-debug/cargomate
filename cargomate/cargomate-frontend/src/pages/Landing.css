@@ -1,0 +1,584 @@
+/* CargoMate Component Scoped Styles */
+
+/* Container */
+#cargomate-app.cargomate-app-container {
+  min-height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#cargomate-app *,
+#cargomate-app *::before,
+#cargomate-app *::after {
+  box-sizing: border-box;
+}
+
+/* Navigation */
+#cargomate-app .cargomate-navbar {
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+#cargomate-app .cargomate-nav-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#cargomate-app .cargomate-nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#cargomate-app .cargomate-brand-title {
+  font-weight: 700;
+  margin: 0;
+}
+
+#cargomate-app .cargomate-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+#cargomate-app .cargomate-nav-link {
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+#cargomate-app .cargomate-nav-link:hover {
+  color: currentColor;
+}
+
+#cargomate-app .cargomate-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+#cargomate-app .cargomate-nav-link:hover::after {
+  width: 100%;
+}
+
+#cargomate-app .cargomate-login-btn {
+  background: none;
+  border: 2px solid;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Hero Section */
+#cargomate-app .cargomate-hero-gradient {
+  background: linear-gradient(135deg, #f97316 0%, #dc2626 100%);
+  position: relative;
+  overflow: hidden;
+  padding: 80px 24px;
+  color: white;
+}
+
+#cargomate-app .cargomate-floating-shape {
+  position: absolute;
+  opacity: 0.1;
+  animation: cargomate-float 20s ease-in-out infinite;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#cargomate-app .cargomate-shape-1 {
+  width: 200px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.1);
+  top: 10%;
+  left: 5%;
+  animation-delay: 0s;
+}
+
+#cargomate-app .cargomate-shape-2 {
+  width: 150px;
+  height: 150px;
+  background: rgba(255, 255, 255, 0.1);
+  top: 60%;
+  right: 10%;
+  animation-delay: 3s;
+}
+
+#cargomate-app .cargomate-shape-3 {
+  width: 100px;
+  height: 100px;
+  background: rgba(255, 255, 255, 0.1);
+  bottom: 20%;
+  left: 15%;
+  animation-delay: 6s;
+}
+
+@keyframes cargomate-float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-30px) rotate(180deg);
+  }
+}
+
+#cargomate-app .cargomate-hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;
+  text-align: center;
+}
+
+#cargomate-app .cargomate-hero-title {
+  font-weight: 800;
+  margin: 0 0 24px 0;
+  line-height: 1.2;
+}
+
+#cargomate-app .cargomate-hero-subtitle {
+  margin: 0 0 48px 0;
+  opacity: 0.95;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+#cargomate-app .cargomate-hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Animations */
+@keyframes cargomate-slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#cargomate-app .cargomate-animate-in {
+  animation: cargomate-slideInUp 0.6s ease forwards;
+}
+
+@keyframes cargomate-slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Buttons */
+#cargomate-app .cargomate-btn-primary {
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  padding: 16px 40px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#cargomate-app .cargomate-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(249, 115, 22, 0.3);
+}
+
+#cargomate-app .cargomate-btn-primary:active {
+  transform: translateY(0);
+}
+
+#cargomate-app .cargomate-btn-secondary {
+  transition: all 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 16px 40px;
+  border: 2px solid white;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#cargomate-app .cargomate-btn-secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Stats Section */
+#cargomate-app .cargomate-stats-section {
+  padding: 60px 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+#cargomate-app .cargomate-stats-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#cargomate-app .cargomate-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 48px;
+  text-align: center;
+}
+
+#cargomate-app .cargomate-stats-counter {
+  font-weight: 800;
+  margin-bottom: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+#cargomate-app .cargomate-stats-grid > div > div:last-child {
+  font-weight: 500;
+}
+
+/* Sections */
+#cargomate-app .cargomate-section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#cargomate-app .cargomate-section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+#cargomate-app .cargomate-section-title {
+  font-weight: 800;
+  margin: 0 0 16px 0;
+}
+
+#cargomate-app .cargomate-section-subtitle {
+  margin: 0;
+}
+
+/* Features Section */
+#cargomate-app .cargomate-features-section {
+  padding: 80px 24px;
+}
+
+#cargomate-app .cargomate-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+#cargomate-app .cargomate-feature-card {
+  padding: 40px;
+  border-radius: 16px;
+  border: 2px solid #e2e8f0;
+}
+
+#cargomate-app .cargomate-feature-icon {
+  margin-bottom: 24px;
+  transition: transform 0.3s ease;
+}
+
+#cargomate-app .cargomate-feature-title {
+  font-weight: 700;
+  margin: 0 0 12px 0;
+}
+
+#cargomate-app .cargomate-feature-desc {
+  margin: 0;
+  line-height: 1.6;
+}
+
+#cargomate-app .cargomate-card-hover {
+  transition: all 0.3s ease;
+}
+
+#cargomate-app .cargomate-card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+#cargomate-app .cargomate-card-hover:hover .cargomate-feature-icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+/* How It Works Section */
+#cargomate-app .cargomate-how-it-works-section {
+  padding: 80px 24px;
+}
+
+#cargomate-app .cargomate-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 48px;
+}
+
+#cargomate-app .cargomate-step-item {
+  text-align: center;
+}
+
+#cargomate-app .cargomate-step-number {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin: 0 auto 24px;
+}
+
+#cargomate-app .cargomate-step-title {
+  font-weight: 700;
+  margin: 0 0 12px 0;
+}
+
+#cargomate-app .cargomate-step-desc {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Testimonials Section */
+#cargomate-app .cargomate-testimonials-section {
+  padding: 80px 24px;
+}
+
+#cargomate-app .cargomate-testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+#cargomate-app .cargomate-testimonial-card {
+  padding: 32px;
+  border-radius: 16px;
+  border: 2px solid #e2e8f0;
+}
+
+#cargomate-app .cargomate-rating {
+  margin-bottom: 16px;
+}
+
+#cargomate-app .cargomate-testimonial-text {
+  margin: 0 0 20px 0;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+#cargomate-app .cargomate-testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#cargomate-app .cargomate-author-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+}
+
+#cargomate-app .cargomate-avatar-purple {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+#cargomate-app .cargomate-avatar-orange {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+#cargomate-app .cargomate-avatar-green {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+#cargomate-app .cargomate-author-name {
+  font-weight: 700;
+}
+
+#cargomate-app .cargomate-author-title {
+  opacity: 0.8;
+}
+
+/* CTA Section */
+#cargomate-app .cargomate-cta-section {
+  padding: 80px 24px;
+  color: white;
+  text-align: center;
+}
+
+#cargomate-app .cargomate-cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+#cargomate-app .cargomate-cta-title {
+  font-weight: 800;
+  margin: 0 0 20px 0;
+}
+
+#cargomate-app .cargomate-cta-subtitle {
+  margin: 0 0 40px 0;
+  opacity: 0.95;
+  line-height: 1.6;
+}
+
+#cargomate-app .cargomate-cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#cargomate-app .cargomate-cta-secondary {
+  background-color: transparent;
+}
+
+/* Footer */
+#cargomate-app .cargomate-footer {
+  color: white;
+  padding: 60px 24px 24px;
+}
+
+#cargomate-app .cargomate-footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#cargomate-app .cargomate-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 48px;
+  margin-bottom: 48px;
+}
+
+#cargomate-app .cargomate-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+#cargomate-app .cargomate-footer-brand-title {
+  font-weight: 700;
+  margin: 0;
+}
+
+#cargomate-app .cargomate-footer-desc {
+  opacity: 0.8;
+  margin: 0;
+  line-height: 1.6;
+}
+
+#cargomate-app .cargomate-footer-heading {
+  font-weight: 700;
+  margin: 0 0 16px 0;
+}
+
+#cargomate-app .cargomate-footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#cargomate-app .cargomate-footer-link {
+  color: white;
+  opacity: 0.8;
+  text-decoration: none;
+}
+
+#cargomate-app .cargomate-footer-link:hover {
+  opacity: 1;
+}
+
+#cargomate-app .cargomate-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 24px;
+  text-align: center;
+}
+
+#cargomate-app .cargomate-footer-copyright {
+  opacity: 0.7;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #cargomate-app .cargomate-nav-content {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  #cargomate-app .cargomate-nav-links {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #cargomate-app .cargomate-hero-gradient {
+    padding: 60px 16px;
+  }
+
+  #cargomate-app .cargomate-hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #cargomate-app .cargomate-btn-primary,
+  #cargomate-app .cargomate-btn-secondary {
+    width: 100%;
+    max-width: 300px;
+    justify-content: center;
+  }
+
+  #cargomate-app .cargomate-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  #cargomate-app .cargomate-features-grid,
+  #cargomate-app .cargomate-testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #cargomate-app .cargomate-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #cargomate-app .cargomate-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

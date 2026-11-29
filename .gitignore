@@ -1,0 +1,63 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+!**/.env.template
+
+# Dependencies
+node_modules/
+**/node_modules/
+.venv/
+**/.venv/
+venv/
+**/venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Local IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime and debug logs
+*.log
+
+# Master GitHub cleanup rules
+# Generated files and local environments
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+.coverage
+.nuxt/
+.cache/
+*.tmp
+*.temp
+desktop.ini
+# Local environment and credentials
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+# Local runtime data
+uploads/
+logs/
+temp/
+tmp/

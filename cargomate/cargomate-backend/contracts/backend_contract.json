@@ -1,0 +1,348 @@
+{
+  "meta": {
+    "generated_at_utc": "2026-02-22T09:29:05+00:00",
+    "source": "server.py"
+  },
+  "http": {
+    "route_count": 64,
+    "routes": [
+      {
+        "method": "GET",
+        "path": "/api/admin/agency-profiles",
+        "endpoint": "list_agency_profiles_for_admin"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/agency-profiles/{profile_id}",
+        "endpoint": "get_agency_profile_for_admin"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/admin/agency-profiles/{profile_id}/status",
+        "endpoint": "review_agency_profile"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/customer-profiles",
+        "endpoint": "list_customer_profiles_for_admin"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/customer-profiles/{profile_id}",
+        "endpoint": "get_customer_profile_for_admin"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/admin/customer-profiles/{profile_id}/status",
+        "endpoint": "review_customer_profile"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/dashboard/overview",
+        "endpoint": "admin_dashboard_overview"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/documents/{document_id}",
+        "endpoint": "stream_admin_document"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/driver-profiles",
+        "endpoint": "list_agency_profiles_for_admin"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/driver-profiles/{profile_id}",
+        "endpoint": "get_agency_profile_for_admin"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/admin/driver-profiles/{profile_id}/status",
+        "endpoint": "review_agency_profile"
+      },
+      {
+        "method": "POST",
+        "path": "/api/admin/login",
+        "endpoint": "admin_login"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/session",
+        "endpoint": "admin_session"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/transport-requests",
+        "endpoint": "list_transport_requests_for_admin"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/transport-requests/{request_id}/review",
+        "endpoint": "get_transport_request_review_for_admin"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/users",
+        "endpoint": "list_users_for_admin"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/users/{user_id}/review",
+        "endpoint": "get_user_review_for_admin"
+      },
+      {
+        "method": "GET",
+        "path": "/api/admin/vehicles",
+        "endpoint": "list_vehicles_for_admin"
+      },
+      {
+        "method": "GET",
+        "path": "/api/agency/bookings",
+        "endpoint": "list_agency_bookings"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/agency/bookings/{booking_id}/complete",
+        "endpoint": "complete_agency_booking"
+      },
+      {
+        "method": "POST",
+        "path": "/api/agency/bookings/{booking_id}/driver-link",
+        "endpoint": "create_driver_tracking_link"
+      },
+      {
+        "method": "GET",
+        "path": "/api/agency/company-logo",
+        "endpoint": "stream_agency_company_logo"
+      },
+      {
+        "method": "GET",
+        "path": "/api/agency/documents/{document_id}",
+        "endpoint": "stream_agency_document"
+      },
+      {
+        "method": "GET",
+        "path": "/api/agency/profile",
+        "endpoint": "get_agency_profile"
+      },
+      {
+        "method": "POST",
+        "path": "/api/agency/profile",
+        "endpoint": "update_agency_profile"
+      },
+      {
+        "method": "GET",
+        "path": "/api/agency/profile-status",
+        "endpoint": "get_agency_profile_status"
+      },
+      {
+        "method": "GET",
+        "path": "/api/agency/requests",
+        "endpoint": "list_agency_requests"
+      },
+      {
+        "method": "POST",
+        "path": "/api/agency/requests/{booking_id}/accept",
+        "endpoint": "accept_agency_request"
+      },
+      {
+        "method": "GET",
+        "path": "/api/agency/vehicles",
+        "endpoint": "list_agency_vehicles"
+      },
+      {
+        "method": "POST",
+        "path": "/api/agency/vehicles",
+        "endpoint": "create_agency_vehicle"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/agency/vehicles/{vehicle_id}",
+        "endpoint": "delete_agency_vehicle"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/agency/vehicles/{vehicle_id}",
+        "endpoint": "update_agency_vehicle"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/agency/vehicles/{vehicle_id}/status",
+        "endpoint": "update_agency_vehicle_status"
+      },
+      {
+        "method": "POST",
+        "path": "/api/auth/login",
+        "endpoint": "login"
+      },
+      {
+        "method": "POST",
+        "path": "/api/auth/register",
+        "endpoint": "register"
+      },
+      {
+        "method": "GET",
+        "path": "/api/customer/bookings",
+        "endpoint": "list_customer_bookings"
+      },
+      {
+        "method": "POST",
+        "path": "/api/customer/bookings",
+        "endpoint": "create_customer_booking"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/customer/bookings/{booking_id}",
+        "endpoint": "delete_customer_booking"
+      },
+      {
+        "method": "GET",
+        "path": "/api/customer/profile",
+        "endpoint": "get_customer_profile"
+      },
+      {
+        "method": "POST",
+        "path": "/api/customer/profile",
+        "endpoint": "submit_customer_profile"
+      },
+      {
+        "method": "GET",
+        "path": "/api/customer/profile-photo",
+        "endpoint": "stream_customer_profile_photo"
+      },
+      {
+        "method": "GET",
+        "path": "/api/customer/profile-status",
+        "endpoint": "get_customer_profile_status"
+      },
+      {
+        "method": "GET",
+        "path": "/api/customer/transports",
+        "endpoint": "search_customer_transports"
+      },
+      {
+        "method": "GET",
+        "path": "/api/driver/bookings",
+        "endpoint": "list_agency_bookings"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/driver/bookings/{booking_id}/complete",
+        "endpoint": "complete_agency_booking"
+      },
+      {
+        "method": "POST",
+        "path": "/api/driver/bookings/{booking_id}/driver-link",
+        "endpoint": "create_driver_tracking_link"
+      },
+      {
+        "method": "GET",
+        "path": "/api/driver/company-logo",
+        "endpoint": "stream_agency_company_logo"
+      },
+      {
+        "method": "GET",
+        "path": "/api/driver/documents/{document_id}",
+        "endpoint": "stream_agency_document"
+      },
+      {
+        "method": "GET",
+        "path": "/api/driver/profile",
+        "endpoint": "get_agency_profile"
+      },
+      {
+        "method": "POST",
+        "path": "/api/driver/profile",
+        "endpoint": "update_agency_profile"
+      },
+      {
+        "method": "GET",
+        "path": "/api/driver/profile-status",
+        "endpoint": "get_agency_profile_status"
+      },
+      {
+        "method": "GET",
+        "path": "/api/driver/requests",
+        "endpoint": "list_agency_requests"
+      },
+      {
+        "method": "POST",
+        "path": "/api/driver/requests/{booking_id}/accept",
+        "endpoint": "accept_agency_request"
+      },
+      {
+        "method": "GET",
+        "path": "/api/driver/vehicles",
+        "endpoint": "list_agency_vehicles"
+      },
+      {
+        "method": "POST",
+        "path": "/api/driver/vehicles",
+        "endpoint": "create_agency_vehicle"
+      },
+      {
+        "method": "DELETE",
+        "path": "/api/driver/vehicles/{vehicle_id}",
+        "endpoint": "delete_agency_vehicle"
+      },
+      {
+        "method": "PUT",
+        "path": "/api/driver/vehicles/{vehicle_id}",
+        "endpoint": "update_agency_vehicle"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/driver/vehicles/{vehicle_id}/status",
+        "endpoint": "update_agency_vehicle_status"
+      },
+      {
+        "method": "GET",
+        "path": "/api/tracking/trips/{trip_id}",
+        "endpoint": "get_trip_tracking_snapshot"
+      },
+      {
+        "method": "GET",
+        "path": "/api/tracking/trips/{trip_id}/bootstrap",
+        "endpoint": "get_driver_tracking_bootstrap"
+      },
+      {
+        "method": "GET",
+        "path": "/api/utils/google/places/autocomplete",
+        "endpoint": "proxy_google_places_autocomplete"
+      },
+      {
+        "method": "GET",
+        "path": "/api/utils/google/places/details",
+        "endpoint": "proxy_google_place_details"
+      },
+      {
+        "method": "GET",
+        "path": "/utils/google/places/autocomplete",
+        "endpoint": "proxy_google_places_autocomplete"
+      },
+      {
+        "method": "GET",
+        "path": "/utils/google/places/details",
+        "endpoint": "proxy_google_place_details"
+      }
+    ]
+  },
+  "socket": {
+    "path": "socket.io",
+    "events": [
+      {
+        "namespace": "/",
+        "event": "connect"
+      },
+      {
+        "namespace": "/",
+        "event": "disconnect"
+      },
+      {
+        "namespace": "/",
+        "event": "tracking:location"
+      }
+    ]
+  }
+}

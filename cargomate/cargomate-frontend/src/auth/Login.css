@@ -1,0 +1,608 @@
+/* CargoMateLogin.css */
+
+/* ==================== RESET & BASE ==================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* overflow: hidden; */
+}
+
+/* ==================== MAIN WRAPPER ==================== */
+.login-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: auto;
+  position: relative;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* ==================== FLOATING SHAPES ==================== */
+.floating-shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.1;
+  animation: float 20s infinite ease-in-out;
+}
+
+.shape-1 {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  left: -100px;
+}
+
+.shape-2 {
+  width: 200px;
+  height: 200px;
+  bottom: -50px;
+  right: -50px;
+  animation-delay: 5s;
+}
+
+.shape-3 {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  right: 10%;
+  animation-delay: 10s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate(30px, -30px) rotate(120deg);
+  }
+  66% {
+    transform: translate(-20px, 20px) rotate(240deg);
+  }
+}
+
+/* ==================== CONTAINER ==================== */
+.login-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* ==================== BRANDING SECTION (LEFT) ==================== */
+.branding-section {
+  flex: 1;
+  padding: 40px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.branding-content {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.brand-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.brand-icon {
+  flex-shrink: 0;
+}
+
+.branding-content h1 {
+  font-weight: 800;
+  margin: 0;
+}
+
+.branding-content h2 {
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  line-height: 1.2;
+}
+
+.brand-subtitle {
+  margin: 0 0 28px 0;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* ==================== FEATURES GRID ==================== */
+.features-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.feature-card {
+  display: flex;
+  align-items: start;
+  gap: 12px;
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover .feature-icon {
+  transform: scale(1.1);
+}
+
+.feature-icon {
+  background-color: rgba(255, 255, 255, 0.2);
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.feature-content h3 {
+  font-weight: 700;
+  margin: 0 0 4px 0;
+}
+
+.feature-content p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* ==================== FORM SECTION (RIGHT) ==================== */
+.form-section {
+  flex: 1;
+  padding: 24px 40px 32px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-y: auto;
+}
+
+.form-content {
+  width: 100%;
+  max-width: 460px;
+  padding: 8px 0 16px;
+  animation: fadeInScale 0.6s ease;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ==================== FORM HEADER ==================== */
+.form-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.form-header h2 {
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.form-header p {
+  margin: 0;
+}
+
+/* ==================== LOGIN FORM ==================== */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.input-field:hover {
+  border-color: #cbd5e1;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1);
+}
+
+.input-field::placeholder {
+  color: #94a3b8;
+}
+
+/* ==================== PASSWORD WRAPPER ==================== */
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper .input-field {
+  padding-right: 50px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  user-select: none;
+  transition: opacity 0.2s ease;
+}
+
+.password-toggle:hover {
+  opacity: 0.7;
+}
+
+/* ==================== CAPTCHA ==================== */
+.captcha-panel {
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.captcha-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.captcha-title {
+  color: #334155;
+  font-weight: 700;
+  font-size: 0.86rem;
+  letter-spacing: 0.01em;
+}
+
+.captcha-refresh-btn {
+  border: 1px solid #fdba74;
+  background: #fff7ed;
+  color: #c2410c;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.captcha-refresh-btn:hover {
+  background: #ffedd5;
+  border-color: #fb923c;
+}
+
+.captcha-canvas-shell {
+  width: 100%;
+  border: 1px dashed #fdba74;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #fff7ed, #ffedd5);
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.captcha-canvas {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: 72px;
+  border-radius: 8px;
+}
+
+.captcha-input-field {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+}
+
+/* ==================== FORM OPTIONS ==================== */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.remember-me input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #f97316;
+}
+
+.forgot-link {
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.forgot-link:hover {
+  opacity: 0.8;
+}
+
+/* ==================== PRIMARY BUTTON ==================== */
+.btn-primary {
+  width: 100%;
+  color: white;
+  padding: 13px 24px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: inherit;
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.25);
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(249, 115, 22, 0.35);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* ==================== SPINNER ==================== */
+.spinner {
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top: 3px solid white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==================== SIGNUP LINK ==================== */
+.signup-link {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.signup-link p {
+  margin: 0;
+}
+
+.signup-link a {
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.signup-link a:hover {
+  opacity: 0.8;
+}
+
+/* ==================== TOAST ==================== */
+.toast {
+  animation: slideInRight 0.3s ease;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(120%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+
+/* Large Desktop (1440px+) */
+@media (min-width: 1440px) {
+  .branding-section {
+    padding: 60px 55px;
+  }
+  
+  .form-section {
+    padding: 60px 55px;
+  }
+  
+  .branding-content {
+    max-width: 580px;
+  }
+  
+  .form-content {
+    max-width: 500px;
+  }
+}
+
+/* Tablet (768px - 1023px) */
+@media (max-width: 1023px) {
+  .login-container {
+    flex-direction: column;
+    min-height: 100%;
+  }
+  
+  .branding-section {
+    min-height: 50vh;
+    padding: 40px 35px;
+  }
+  
+  .form-section {
+    min-height: auto;
+    overflow: visible;
+    padding: 40px 35px;
+  }
+}
+
+/* Mobile (320px - 767px) */
+@media (max-width: 767px) {
+  .branding-section {
+    min-height: 45vh;
+    padding: 32px 28px;
+  }
+  
+  .brand-header {
+    margin-bottom: 24px;
+  }
+  
+  .brand-header h1 {
+    font-size: 24px;
+  }
+  
+  .branding-content h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+  }
+  
+  .brand-subtitle {
+    font-size: 15px;
+    margin-bottom: 28px;
+  }
+  
+  .features-grid {
+    gap: 16px;
+  }
+  
+  .feature-icon {
+    width: 44px;
+    height: 44px;
+  }
+  
+  .form-section {
+    min-height: 55vh;
+    padding: 32px 28px;
+  }
+  
+  .form-header {
+    margin-bottom: 28px;
+  }
+  
+  .form-header h2 {
+    font-size: 26px;
+  }
+  
+  .login-form {
+    gap: 18px;
+  }
+  
+  .input-field {
+    padding: 12px 14px;
+    font-size: 15px;
+  }
+  
+  .btn-primary {
+    padding: 14px 20px;
+  }
+  
+  .captcha-refresh-btn {
+    padding: 5px 9px;
+    font-size: 0.75rem;
+  }
+  
+  /* Hide some floating shapes on mobile */
+  .shape-2,
+  .shape-3 {
+    display: none;
+  }
+}
+
+/* Small Mobile (320px - 479px) */
+@media (max-width: 479px) {
+  .branding-section {
+    padding: 28px 24px;
+  }
+  
+  .brand-header {
+    gap: 10px;
+  }
+  
+  .brand-icon {
+    font-size: 32px;
+  }
+  
+  .brand-header h1 {
+    font-size: 22px;
+  }
+  
+  .branding-content h2 {
+    font-size: 24px;
+  }
+  
+  .form-section {
+    padding: 28px 24px;
+  }
+  
+  .form-header h2 {
+    font-size: 24px;
+  }
+  
+}

@@ -1,0 +1,124 @@
+/* .driver-reg-body {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.driver-reg-gradient-header {
+  background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 50%, #1e3a5f 100%);
+}
+
+.driver-reg-section-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.driver-reg-section-card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.driver-reg-input-field {
+  transition: all 0.2s ease;
+  border: 2px solid #e5e7eb;
+}
+
+.driver-reg-input-field:focus {
+  border-color: #2d5a87;
+  box-shadow: 0 0 0 3px rgba(45, 90, 135, 0.1);
+}
+
+.driver-reg-file-upload {
+  border: 2px dashed #cbd5e1;
+  transition: all 0.3s ease;
+}
+
+.driver-reg-file-upload:hover {
+  border-color: #2d5a87;
+  background: rgba(45, 90, 135, 0.05);
+}
+
+.driver-reg-file-upload.uploaded {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.05);
+}
+
+.driver-reg-section-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.driver-reg-progress-step {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.driver-reg-progress-line {
+  height: 4px;
+  flex: 1;
+  transition: all 0.3s ease;
+}
+
+.driver-reg-checkbox-custom {
+  width: 20px;
+  height: 20px;
+  accent-color: #2d5a87;
+}
+
+@keyframes driver-reg-slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.driver-reg-animate-slide-in {
+  animation: driver-reg-slideIn 0.4s ease-out forwards;
+}
+
+.driver-reg-toast {
+  animation: driver-reg-slideIn 0.3s ease-out;
+}
+
+.driver-reg-btn-primary {
+  background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
+  transition: all 0.3s ease;
+}
+
+.driver-reg-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(30, 58, 95, 0.3);
+}
+
+.driver-reg-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.driver-reg-indian-flag-stripe {
+  height: 4px;
+  background: linear-gradient(to right, #FF9933 33.33%, white 33.33%, white 66.66%, #138808 66.66%);
+}
+
+.driver-reg-hidden {
+  display: none;
+}
+
+@view-transition {
+  navigation: auto;
+} */
